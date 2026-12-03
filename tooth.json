@@ -8,7 +8,8 @@
     "description": "Data-driven tag registry for LeviLamina",
     "tags": [
       "platform:levilamina",
-      "type:mod"
+      "type:mod",
+      "library"
     ]
   },
   "variants": [
